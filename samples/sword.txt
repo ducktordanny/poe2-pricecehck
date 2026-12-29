@@ -1,0 +1,25 @@
+Item Class: One Hand Swords
+Rarity: Rare
+Rapture Scratch
+Mortuary Sword
+--------
+Physical Damage: 40-67
+Fire Damage: 18-27 (fire)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.75 (augmented)
+--------
+Requires: Level 67, 57 Str, 78 (unmet) Dex
+--------
+Item Level: 68
+--------
+{ Implicit Modifier }
+Parried Debuff lasts for an additional +1 second
+--------
+{ Prefix Modifier "Burning" (Tier: 7) — Damage, Elemental, Fire, Attack }
+Adds 18(13-19) to 27(21-29) Fire Damage
+{ Suffix Modifier "of Siphoning" (Tier: 3) — Mana }
+Gain 22(21-27) Mana per enemy killed
+{ Suffix Modifier "of Fame" (Tier: 3) — Attack, Speed }
+21(20-22)% increased Attack Speed
+{ Suffix Modifier "of the Goliath" (Tier: 3) — Attribute }
++26(25-27) to Strength

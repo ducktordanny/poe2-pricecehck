@@ -1,0 +1,26 @@
+Item Class: Gloves
+Rarity: Rare
+Fate Fingers
+Steelmail Gauntlets
+--------
+Armour: 162 (augmented)
+Evasion Rating: 147 (augmented)
+--------
+Requires: Level 65, 44 Str, 44 Dex
+--------
+Item Level: 67
+--------
+{ Prefix Modifier "Stout" (Tier: 5) — Life }
++65(60-79) to maximum Life
+{ Prefix Modifier "Hero's" (Tier: 2) — Armour, Evasion }
+82(80-91)% increased Armour and Evasion
+{ Prefix Modifier "Honed" (Tier: 6) — Damage, Physical, Attack }
+Adds 5(4-6) to 8(8-11) Physical Damage to Attacks
+{ Suffix Modifier "of the Desperate" (Tier: 1) — Mana, Physical, Attack }
+Leech 8.58(8-8.9)% of Physical Attack Damage as Mana
+{ Suffix Modifier "of the Maelstrom" (Tier: 3) — Elemental, Lightning, Resistance }
++34(31-35)% to Lightning Resistance
+{ Suffix Modifier "of the Seal" (Tier: 8) — Elemental, Cold, Resistance }
++9(6-10)% to Cold Resistance
+--------
+Note: ~b/o 2 divine
