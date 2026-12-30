@@ -54,4 +54,36 @@ Open with one bold line about the pasted item, then the note to paste on it in t
 - Leave out tables and lists of competing listings unless the user asks to see the comparables.
 - If it is not worth listing (it would go for less than about 1 exalted), give no price at all. The bold line is "Not worth selling." and the next sentence says to vendor or disenchant it and why. The user found both "0-1 exalted" and "under 1 exalted" confusing.
 
+### Price card (desktop app)
+
+When the `mcp__visualize__show_widget` tool is available, show the result as a card instead of the bold line. Call `mcp__visualize__read_me` (module `mockup`) once per session first. Without the tool, use the text format above.
+
+- One card per item. Before it, write one short sentence naming the item and its price or verdict, so the answer survives if the card does not render. After it, write the one to three sentences of reasoning.
+- Price badge: class `yes` with the range, or `no` with "Not worth selling". Leave out the `note` row when it is not worth selling.
+- Mod chips, at most six, shortened: `good` with an up arrow for what carries the price, `bad` with a down arrow for what holds it back (including missing things, such as "No life"), plain for filler.
+- Item name colour: `--text-warning` for rare, `--text-accent` for magic, `--text-tint-orange` for unique.
+- HTML-escape the item's name and mods.
+
+```html
+<h2 class="sr-only">NAME: PRICE OR VERDICT</h2>
+<style>
+.pc{background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:1rem 1.25rem}
+.pc .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.pc .name{font-size:16px;font-weight:500;color:var(--text-warning)}
+.pc .sub{font-size:13px;color:var(--text-secondary)}
+.pc .price{font-size:22px;font-weight:500;padding:4px 14px;border-radius:var(--radius)}
+.pc .mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pc .mod{font-size:13px;padding:4px 10px;border-radius:var(--radius);background:var(--bg-neutral);color:var(--text-secondary)}
+.pc .yes,.pc .good{background:var(--bg-success);color:var(--text-success)}
+.pc .no,.pc .bad{background:var(--bg-danger);color:var(--text-danger)}
+.pc .note{margin-top:14px;font-size:13px;color:var(--text-secondary)}
+.pc code{font-family:var(--font-mono);font-size:14px;color:var(--text-primary);user-select:all}
+</style>
+<div class="pc">
+<div class="top"><div><div class="name">NAME</div><div class="sub">BASE, RARITY AND CLASS</div></div><div class="price yes">5-10 exalted</div></div>
+<div class="mods"><span class="mod good"><i class="ti ti-arrow-up" aria-hidden="true"></i> 120 life</span><span class="mod">20 mana on kill</span><span class="mod bad"><i class="ti ti-arrow-down" aria-hidden="true"></i> Low evasion</span></div>
+<div class="note">Stash note <code>~b/o 7 exalted</code></div>
+</div>
+```
+
 Listing itself happens in the user's stash in-game. Do not offer to automate it: automating game input is against the game's terms of service.
